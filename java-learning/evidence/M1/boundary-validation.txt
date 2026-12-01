@@ -1,0 +1,6 @@
+历史记录：这是补齐前的首次小实验；当前完整 Maven/JUnit/JAR 验收结果见 maven-validation.txt。
+
+Executed with java -ea against compiled production classes and locally cached Jackson 2.18.3.
+PASS: repository conflicts and snapshots; search and ordering; grouping and timezone; fiscal dates; ratio and overflow; Unicode title; suppressed exceptions; injected save failure with disk/memory preservation and reopen.
+This smoke probe is not the JUnit/Surefire suite. Full Maven clean verify remains pending dependency availability.
+Probe source: /private/tmp/m1-review-jvkszglu/SmokeProbe.java

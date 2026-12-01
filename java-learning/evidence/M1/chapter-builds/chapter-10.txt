@@ -1,0 +1,107 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< dev.javalearning:m1-notes-cli >--------------------
+[INFO] Building m1-notes-cli 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ m1-notes-cli ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ m1-notes-cli ---
+[INFO] skip non existing resourceDirectory /private/tmp/m1-final-chapters-pe90xubs/chapter-10/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ m1-notes-cli ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 17 source files with javac [debug release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ m1-notes-cli ---
+[INFO] skip non existing resourceDirectory /private/tmp/m1-final-chapters-pe90xubs/chapter-10/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ m1-notes-cli ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ m1-notes-cli ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running dev.javalearning.notes.NoteTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in dev.javalearning.notes.NoteTest
+[INFO] Running dev.javalearning.notes.NoteQueriesTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in dev.javalearning.notes.NoteQueriesTest
+[INFO] Running dev.javalearning.notes.AppTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 s -- in dev.javalearning.notes.AppTest
+[INFO] Running dev.javalearning.notes.MenuTreeTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in dev.javalearning.notes.MenuTreeTest
+[INFO] Running dev.javalearning.notes.RepositoryTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in dev.javalearning.notes.RepositoryTest
+[INFO] Running dev.javalearning.notes.DataFormatsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in dev.javalearning.notes.DataFormatsTest
+[INFO] Running dev.javalearning.notes.CollectionContractsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in dev.javalearning.notes.CollectionContractsTest
+[INFO] Running dev.javalearning.notes.DictionaryInputTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in dev.javalearning.notes.DictionaryInputTest
+[INFO] Running dev.javalearning.notes.TypedFieldsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in dev.javalearning.notes.TypedFieldsTest
+[INFO] Running dev.javalearning.notes.ReportTotalsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in dev.javalearning.notes.ReportTotalsTest
+[INFO] Running dev.javalearning.notes.LoopNoteQueriesTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in dev.javalearning.notes.LoopNoteQueriesTest
+[INFO] Running dev.javalearning.notes.FailureBoundaryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in dev.javalearning.notes.FailureBoundaryTest
+[INFO] Running dev.javalearning.notes.FileNoteRepositoryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in dev.javalearning.notes.FileNoteRepositoryTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 57, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ m1-notes-cli ---
+[INFO] Building jar: /private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/m1-notes-cli-0.1.0.jar
+[INFO] 
+[INFO] --- shade:3.5.0:shade (default) @ m1-notes-cli ---
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.18.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.18.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.18.3 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] jackson-annotations-2.18.3.jar, jackson-core-2.18.3.jar, jackson-databind-2.18.3.jar, m1-notes-cli-0.1.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] jackson-annotations-2.18.3.jar, jackson-core-2.18.3.jar, jackson-databind-2.18.3.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE
+[WARNING]   - META-INF/NOTICE
+[WARNING] jackson-core-2.18.3.jar, jackson-databind-2.18.3.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/m1-notes-cli-0.1.0.jar with /private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/m1-notes-cli-0.1.0-shaded.jar
+[INFO] 
+[INFO] --- failsafe:3.5.2:integration-test (default) @ m1-notes-cli ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running dev.javalearning.notes.PackagedCliIT
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.678 s -- in dev.javalearning.notes.PackagedCliIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- failsafe:3.5.2:verify (default) @ m1-notes-cli ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.576 s
+[INFO] Finished at: 2026-11-25T14:39:30+08:00
+[INFO] ------------------------------------------------------------------------

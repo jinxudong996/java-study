@@ -1,0 +1,20 @@
+历史记录：这是补齐前的首次小实验；当前完整 Maven/JUnit/JAR 验收结果见 maven-validation.txt。
+
+Compiled 13 production Java files with javac --release 21.
+Classes: /private/tmp/m1-review-jvkszglu/classes
+Jackson: locally cached 2.18.3 jars.
+Each CLI invocation below starts a separate Java process.
+list: exit=0; stdout=''; stderr=
+add: exit=0; stdout='id=8de3efc7-2cf9-40ca-9954-e81a48fa1360 title=Java 🙂 content=中文\\u000a"引号"\\路径 updatedAt=2026-11-25T04:02:28.204132Z'; stderr=
+get: exit=0; stdout='id=8de3efc7-2cf9-40ca-9954-e81a48fa1360 title=Java 🙂 content=中文\\u000a"引号"\\路径 updatedAt=2026-11-25T04:02:28.204132Z'; stderr=
+search: exit=0; stdout='id=8de3efc7-2cf9-40ca-9954-e81a48fa1360 title=Java 🙂 content=中文\\u000a"引号"\\路径 updatedAt=2026-11-25T04:02:28.204132Z'; stderr=
+update: exit=0; stdout='id=8de3efc7-2cf9-40ca-9954-e81a48fa1360 title=SQL content=新正文 updatedAt=2026-11-25T04:02:28.780030Z'; stderr=
+get: exit=0; stdout='id=8de3efc7-2cf9-40ca-9954-e81a48fa1360 title=SQL content=新正文 updatedAt=2026-11-25T04:02:28.780030Z'; stderr=
+add: exit=2; stdout=''; stderr=INVALID_INPUT: title must not be blank
+get: exit=2; stdout=''; stderr=INVALID_INPUT: Invalid UUID string: invalid-id
+delete: exit=0; stdout='deleted=8de3efc7-2cf9-40ca-9954-e81a48fa1360'; stderr=
+get: exit=3; stdout=''; stderr=NOT_FOUND: note not found: 8de3efc7-2cf9-40ca-9954-e81a48fa1360
+delete: exit=3; stdout=''; stderr=NOT_FOUND: note not found: 8de3efc7-2cf9-40ca-9954-e81a48fa1360
+list: exit=0; stdout=''; stderr=
+add: exit=4; stdout=''; stderr=STORAGE: invalid snapshot: /private/tmp/m1-review-jvkszglu/notes.json
+Maven/JUnit clean verify: NOT RUN TO COMPLETION; dependency download unavailable in sandbox; approval attempt interrupted.

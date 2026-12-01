@@ -1,0 +1,20 @@
+M1 validation: 2026-11-25T14:39:30.432701+08:00
+Final project: mvn -B -Dmaven.repo.local=/private/tmp/java-m1-maven-repository clean verify -> BUILD SUCCESS
+Surefire: 57 tests; Failsafe packaged JAR: 1 test; failures=0 errors=0 skipped=0.
+Chapter tests are cumulative; the counts below are not distinct tests to add together.
+chapter-04: 9 tests; exit=0; failures/errors/skips=0
+chapter-05: 17 tests; exit=0; failures/errors/skips=0
+chapter-06: 25 tests; exit=0; failures/errors/skips=0
+chapter-07: 27 tests; exit=0; failures/errors/skips=0
+chapter-08: 35 tests; exit=0; failures/errors/skips=0
+chapter-09: 45 tests; exit=0; failures/errors/skips=0
+chapter-10: 58 tests; exit=0; failures/errors/skips=0
+JDK: openjdk version "21.0.2" 2024-01-16
+OpenJDK Runtime Environment (build 21.0.2+13-58)
+OpenJDK 64-Bit Server VM (build 21.0.2+13-58, mixed mode, sharing)
+Maven: Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+Maven home: /Users/00572507/.dev-tools/apache-maven-3.9.16
+Java version: 21.0.2, vendor: Oracle Corporation, runtime: /Users/00572507/.dev-tools/jdk21/Contents/Home
+Default locale: zh_CN_#Hans, platform encoding: UTF-8
+OS name: "mac os x", version: "15.6", arch: "aarch64", family: "mac"
+Structured report summaries, source fingerprints and original report paths: maven-validation.json

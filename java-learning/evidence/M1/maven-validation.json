@@ -1,0 +1,859 @@
+{
+  "date": "2026-11-25T14:39:30.432701+08:00",
+  "final_command": [
+    "mvn",
+    "-B",
+    "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+    "clean",
+    "verify"
+  ],
+  "final_exit_code": 0,
+  "final_suites": [
+    {
+      "name": "dev.javalearning.notes.AppTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.AppTest.xml",
+      "report_sha256": "2935689e1bd37e131b84f752c15d0e587dd9884b8c87822ce81298f9fedde7b8"
+    },
+    {
+      "name": "dev.javalearning.notes.CollectionContractsTest",
+      "kind": "surefire-reports",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+      "report_sha256": "7c33bc623a3a5e0a33a6aa67d9a5e8aaad4002195eb00011db89e3222a9d6b55"
+    },
+    {
+      "name": "dev.javalearning.notes.DataFormatsTest",
+      "kind": "surefire-reports",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.DataFormatsTest.xml",
+      "report_sha256": "73855f8b373e185f3b2f3b31403513bdfecc4e4e1c4fa07bbaf9549c1033a13d"
+    },
+    {
+      "name": "dev.javalearning.notes.DictionaryInputTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+      "report_sha256": "908d9c102d6aa316ca00e9604bd2cc7069dd3daef5c8642fafc5ad5778137584"
+    },
+    {
+      "name": "dev.javalearning.notes.FailureBoundaryTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.FailureBoundaryTest.xml",
+      "report_sha256": "945a5280d2221474ad80f64b65e6a0fa8282a6a29216d2d7904c744abe3e42f3"
+    },
+    {
+      "name": "dev.javalearning.notes.FileNoteRepositoryTest",
+      "kind": "surefire-reports",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.FileNoteRepositoryTest.xml",
+      "report_sha256": "85d4163e08f60db11b2ba135e1d8102d3913eeecf1e4871cc8e2ef76497ac49b"
+    },
+    {
+      "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+      "report_sha256": "b22862db06f4c102476ba7903ad9946eddffd244f9ef8693217d4e6987c03891"
+    },
+    {
+      "name": "dev.javalearning.notes.MenuTreeTest",
+      "kind": "surefire-reports",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+      "report_sha256": "832d7c4d8dbe5210af1fa69fbd6b7edd89900ca1395d516786b9374dfbc880a9"
+    },
+    {
+      "name": "dev.javalearning.notes.NoteQueriesTest",
+      "kind": "surefire-reports",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.NoteQueriesTest.xml",
+      "report_sha256": "8cb6d51c2bcdc248e78fad61f05f067c373ef4161396ff8a2825db41639e3ce4"
+    },
+    {
+      "name": "dev.javalearning.notes.NoteTest",
+      "kind": "surefire-reports",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+      "report_sha256": "1061a3840374630e06fe6c2a108b50bf7b933a3f122ac02f94b279529a9c3398"
+    },
+    {
+      "name": "dev.javalearning.notes.ReportTotalsTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.ReportTotalsTest.xml",
+      "report_sha256": "19eb716693493d1d137242c67cf0b73a6d66dedd44b8d4e1140bc2f3f0897160"
+    },
+    {
+      "name": "dev.javalearning.notes.RepositoryTest",
+      "kind": "surefire-reports",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+      "report_sha256": "b68ac5bf150caafc1f6fc29e94f9b1cf1e3c93a2d41e5b8404ea350a80deab4b"
+    },
+    {
+      "name": "dev.javalearning.notes.TypedFieldsTest",
+      "kind": "surefire-reports",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+      "report_sha256": "0cebfa08f5239867186c79a487f5f920a3f3e92a52458ad6af70c835d5ef7f7f"
+    },
+    {
+      "name": "dev.javalearning.notes.PackagedCliIT",
+      "kind": "failsafe-reports",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "report": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/labs/M1-notes-cli/target/failsafe-reports/TEST-dev.javalearning.notes.PackagedCliIT.xml",
+      "report_sha256": "67e796ee7350d842520881484d6f1a67506e0d22cc3d1c4116c1a2e06011f2cb"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 4,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-04",
+      "exit_code": 0,
+      "test_count": 9,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-04/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "3b9ed003e1227753e3a86686fdee999bd64a11aea18f9c4c8d5a4bda96bf0525"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-04/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "ba58ac30847152143ec47edc654c7e81114438a58131a27b55f51da938d63b1e"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-04.txt"
+    },
+    {
+      "chapter": 5,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-05",
+      "exit_code": 0,
+      "test_count": 17,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-05/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "7256d0c90a06570a8e4116ddd9fc69788d5b907315864874e976854325ac16c0"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-05/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "b34f00a3d150b80cd35a52f6c46dfc4cb5e387456eb9d2c6bf816082de65e477"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-05/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "57fd1dd7391e61e4128c2c8ecfe3926561b4c058f5593e8e1187ca9b1d1cea4e"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-05/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "8253796763439c2506364901acbb7bc3392c3e9bd7a891a2f14c84bec8401c07"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-05.txt"
+    },
+    {
+      "chapter": 6,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06",
+      "exit_code": 0,
+      "test_count": 25,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.CollectionContractsTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+          "report_sha256": "de089845f9e6b3c59931ef641b551d187da00d6388135c7aed85961087ae0b1d"
+        },
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "6c5aed23c478a108cc5b65594d79c9119bacae128db6c1674dac1dce56780ded"
+        },
+        {
+          "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+          "report_sha256": "950bad3477e2bbc96721cba827c9cfc343e0a3c689d553d8bcec84b37625155c"
+        },
+        {
+          "name": "dev.javalearning.notes.MenuTreeTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+          "report_sha256": "6366b23bd29612cd588417d6650d4f725aa73541b866c89b76486471eb29ce8f"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "8181a4aaed37dad16e6ad4315d9131f0dc17e1ae877c7f16a6a616b589713cc1"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "25f0b2211018e90d19904a46e514a4e1abc81db184377090cd662d12ed508c43"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-06/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "926e4c432362b48198aecfdb8c3e9fd536d77fd10202c5e505e993a6aa16bd9f"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-06.txt"
+    },
+    {
+      "chapter": 7,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07",
+      "exit_code": 0,
+      "test_count": 27,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.CollectionContractsTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+          "report_sha256": "3f3187b9ffbe5dea2b7915b85c872fab3e31f2cb6038c92bb9b9357d6c10157f"
+        },
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "c7150ea49b5e63abd8aa21e896753ed8523bdcf20c41c4252ac5e3a216c6154c"
+        },
+        {
+          "name": "dev.javalearning.notes.FailureBoundaryTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.FailureBoundaryTest.xml",
+          "report_sha256": "82cd814cf3ce8c17c9c0196024cf711795d8b555a6c17add560bb8d0c5ba35c8"
+        },
+        {
+          "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+          "report_sha256": "a114fbe4177d597f05398b622cf9debbb1c62ce18ec6fd6de4d4f2d54d7895ea"
+        },
+        {
+          "name": "dev.javalearning.notes.MenuTreeTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+          "report_sha256": "f49b468ac4924c3f714300e586ec38f0ac5560245bc37ccf75a3e42ee2d85f6f"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "ac72fadc97364ed65fa4a777196e27c575a7d91d102036cb641ead0def6c17b1"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "8031e5ac992e665b27065d17be37301cc6237a43f7e475fd45bb2374faee6cc9"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-07/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "d7f831b72dc8b1ba5cf2d4ff63247a13e07ce208f66934f644448cec40c6204b"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-07.txt"
+    },
+    {
+      "chapter": 8,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08",
+      "exit_code": 0,
+      "test_count": 35,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.CollectionContractsTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+          "report_sha256": "5f5195ba67d9673d40a80f85ab3a641e059bc841a065ce2e82cc07bc1877c35c"
+        },
+        {
+          "name": "dev.javalearning.notes.DataFormatsTest",
+          "kind": "surefire-reports",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.DataFormatsTest.xml",
+          "report_sha256": "4bd23dca90e1eab272161d4ebbe508ca8e8a72563fa9f77488bdf329e9da7418"
+        },
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "54de302213867f665ca569fbe5ffb746d0c07f2036630b0817a22fe728513708"
+        },
+        {
+          "name": "dev.javalearning.notes.FailureBoundaryTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.FailureBoundaryTest.xml",
+          "report_sha256": "661957c8a5815dba3ab35a7c4fa2ed9e821c1c3e375ca04b3afa38affe8c0f7d"
+        },
+        {
+          "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+          "report_sha256": "f172425a82a0bb4c234c3491e0fb845a2d9142c0b325d2a577fe946411dc1f10"
+        },
+        {
+          "name": "dev.javalearning.notes.MenuTreeTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+          "report_sha256": "21ca15c0920008916b6e0dd40d06f608e6aa84b8746ff1551fd16f86adf04c1e"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "8c2411ba7c14a96d10b7794e0d4c1f1d21322e0309b1ecd005167dd3059d77b3"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "7a367ff1b94c497697421d55a6e9d7e65cd32b92977d633bb18857202b4329a9"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-08/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "77955bccc3f1c339cffa884945f5469652a39874059cc512639f3fd520705cf8"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-08.txt"
+    },
+    {
+      "chapter": 9,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "test"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09",
+      "exit_code": 0,
+      "test_count": 45,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.CollectionContractsTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+          "report_sha256": "d19867cc4b9f09fa95442536eb5a10aa62dffb5c85965623950d5d2fe6dc04b1"
+        },
+        {
+          "name": "dev.javalearning.notes.DataFormatsTest",
+          "kind": "surefire-reports",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.DataFormatsTest.xml",
+          "report_sha256": "2a3cfaff6d8adf6e8a3c17c12e7b185f6a63b89523bc1a26621e57e97dde9fa7"
+        },
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "321c11d28fe7ba87681fcc5dcb27bbecf2992001ec60135fc19d406cc370b0ad"
+        },
+        {
+          "name": "dev.javalearning.notes.FailureBoundaryTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.FailureBoundaryTest.xml",
+          "report_sha256": "fa1794573b89bac797454b7013a40864d5460e3d6bb133ddbecb5fb33998c3de"
+        },
+        {
+          "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+          "report_sha256": "f92a067060c81de31a7728773033203fbad87753e3d047b59012975e23c24d6b"
+        },
+        {
+          "name": "dev.javalearning.notes.MenuTreeTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+          "report_sha256": "5d206cdd069f0b355dcc4184bad6ad5847537332b0f7a1049a273bf878c48728"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.NoteQueriesTest.xml",
+          "report_sha256": "e622d5c9e208aa1379eaaacafa3232a7e2692d067135599750c0388e222b2fdd"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "76f8aa118e88eb1af644f7751a107e479adfdaa56af24ad328f8021ddcae02d1"
+        },
+        {
+          "name": "dev.javalearning.notes.ReportTotalsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.ReportTotalsTest.xml",
+          "report_sha256": "6dac46a534de5c0a6a634003263c61689ace0f6aa744d8d909abb66c374bd9b3"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "73e41381f7daa8da192b1f77eea1638cc2153b43044bc094501d5ed2ac0a284e"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-09/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "6756c1c350893e5a3d375372dec934a73d6c1891abfcf40874caa225513cc7f7"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-09.txt"
+    },
+    {
+      "chapter": 10,
+      "command": [
+        "mvn",
+        "-o",
+        "-B",
+        "-Dmaven.repo.local=/private/tmp/java-m1-maven-repository",
+        "clean",
+        "verify"
+      ],
+      "cwd": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10",
+      "exit_code": 0,
+      "test_count": 58,
+      "suites": [
+        {
+          "name": "dev.javalearning.notes.AppTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.AppTest.xml",
+          "report_sha256": "15e6dd32ed6457ae617f602c3fc2a515ebb41f029b2679d0bdb9b16d7dcf2248"
+        },
+        {
+          "name": "dev.javalearning.notes.CollectionContractsTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.CollectionContractsTest.xml",
+          "report_sha256": "cd6dcc842d8dd5d30003e0f9734312f446f7baf38af973c8e0317e27ff6272fd"
+        },
+        {
+          "name": "dev.javalearning.notes.DataFormatsTest",
+          "kind": "surefire-reports",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.DataFormatsTest.xml",
+          "report_sha256": "fbcd546daed21ed8f43d0df42dea1afe7d87329dbaa05feae840cf456e4de77b"
+        },
+        {
+          "name": "dev.javalearning.notes.DictionaryInputTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.DictionaryInputTest.xml",
+          "report_sha256": "8716db6fe862817349055075c9749f1f55b926c388e0996a11afd129b09068ad"
+        },
+        {
+          "name": "dev.javalearning.notes.FailureBoundaryTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.FailureBoundaryTest.xml",
+          "report_sha256": "f35f6cd83687f1f4e59c2261fa48ea1aad3611946858f3b3ef933cd1c58cdeeb"
+        },
+        {
+          "name": "dev.javalearning.notes.FileNoteRepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.FileNoteRepositoryTest.xml",
+          "report_sha256": "f00bf614f1ebdf7fa959faa6a7527b8b5b2d6ae88c3ec5731b57eca6e2e3da1f"
+        },
+        {
+          "name": "dev.javalearning.notes.LoopNoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.LoopNoteQueriesTest.xml",
+          "report_sha256": "54d55d9f246b56363e4487a45f225c3676757bdce69c557122385e41ced8f01b"
+        },
+        {
+          "name": "dev.javalearning.notes.MenuTreeTest",
+          "kind": "surefire-reports",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.MenuTreeTest.xml",
+          "report_sha256": "5b876ee470e9cefd98916ce2d27515d0dfc51793e3daf24ec367024182866f2e"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteQueriesTest",
+          "kind": "surefire-reports",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.NoteQueriesTest.xml",
+          "report_sha256": "74368eb3f4968b971a518040e1ef28a6e1bb1807cd0c659f91e2ab74748c2876"
+        },
+        {
+          "name": "dev.javalearning.notes.NoteTest",
+          "kind": "surefire-reports",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.NoteTest.xml",
+          "report_sha256": "b9832c87e7849aa13764ec89833c5d10b32cf05e290221358f497aab58a0477a"
+        },
+        {
+          "name": "dev.javalearning.notes.ReportTotalsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.ReportTotalsTest.xml",
+          "report_sha256": "6100d147b2c09fc9336202adb3a65c552a3d26427a4ba4538bca81dcf8964b08"
+        },
+        {
+          "name": "dev.javalearning.notes.RepositoryTest",
+          "kind": "surefire-reports",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.RepositoryTest.xml",
+          "report_sha256": "e19c6b5333fd02112a29fe773aff0da566268ddccddb97b7c7d8e91a7162deca"
+        },
+        {
+          "name": "dev.javalearning.notes.TypedFieldsTest",
+          "kind": "surefire-reports",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/surefire-reports/TEST-dev.javalearning.notes.TypedFieldsTest.xml",
+          "report_sha256": "b948d0d9515cf04620617d17f651460bfbba72db86a62acbbb369ef1885a0cff"
+        },
+        {
+          "name": "dev.javalearning.notes.PackagedCliIT",
+          "kind": "failsafe-reports",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "report": "/private/tmp/m1-final-chapters-pe90xubs/chapter-10/target/failsafe-reports/TEST-dev.javalearning.notes.PackagedCliIT.xml",
+          "report_sha256": "733b49fdc257e566507570a1e307defc6bdf0e15a87086201baff01d6c55a541"
+        }
+      ],
+      "log": "/Users/00572507/Desktop/project/RAGNexus-main/java/java-learning/evidence/M1/chapter-builds/chapter-10.txt"
+    }
+  ],
+  "source_hashes": {
+    "pom.xml": "60ad8a95acb917d652372d291daa90c08db43caa900c97a1474600e9fd10f2d0",
+    "src/main/java/dev/javalearning/notes/App.java": "bf84f72728411fc77e959c38614879eb2fa8b2822df198f4501f0fa28df5e172",
+    "src/main/java/dev/javalearning/notes/DataFormats.java": "712940dd37253d326cbf1bd408b553119dab3eaabf2dadac6d7040a536a15ec6",
+    "src/main/java/dev/javalearning/notes/FileNoteRepository.java": "59a75ec2c0862dd719326a8b2777a888433e1ccbaaa05ee94477681e2f342551",
+    "src/main/java/dev/javalearning/notes/InMemoryNoteRepository.java": "ab3792500d8019af90c8c893674248842e1ddd49e8c5c3c37c440b929752c1dd",
+    "src/main/java/dev/javalearning/notes/JsonSnapshotStore.java": "9cc17af24a231e9a998767f94c28e40c8e412976412285cfccad5caeac15bcaf",
+    "src/main/java/dev/javalearning/notes/Note.java": "ace1a5c4846726044e2afca169a3e1a6eb079fd28fde5143855e93d739cf7cff",
+    "src/main/java/dev/javalearning/notes/NoteInput.java": "388d469413bd9f0b5e4712d0193a7af9158440061c6be5985e6c08b7d50dfeb5",
+    "src/main/java/dev/javalearning/notes/NoteQueries.java": "8f74b1c8214eb0d19e88f9ec481be5ba9ca1a3911fb21bcb3d323b9028889321",
+    "src/main/java/dev/javalearning/notes/NoteRepository.java": "02e91f7c79d86fe876dabca006a8147d47bf41663622db570dee41e3b841ada9",
+    "src/main/java/dev/javalearning/notes/NoteService.java": "8cdbefd8286466bc307bf891f06acb5d121c7018c47922716c16af5ec7c00869",
+    "src/main/java/dev/javalearning/notes/NotesException.java": "febb3ef5dbef10714a7f01704217ddb623215a264ba6a6b8070683d23804a309",
+    "src/main/java/dev/javalearning/notes/Page.java": "10170b9d2006c59e5fb7e5d8a386671141d71e9ef3062d56440d5c5d871ee327",
+    "src/main/java/dev/javalearning/notes/TitlePolicy.java": "742b036bd2f03efab358a60bb019793d59b6bbe77506dfc434a3c840264aec64",
+    "src/main/java/dev/javalearning/notes/practice/DictionaryInput.java": "e2a0cad479310fb4b8d9d8a9fb0fb1fb2c1e58d71e31ed7283ab89bd59294196",
+    "src/main/java/dev/javalearning/notes/practice/MenuTree.java": "294cfec1101a414cfbec09ad1863065d4bac4f83bec42749bd6a15205f6760f9",
+    "src/main/java/dev/javalearning/notes/practice/ReportTotals.java": "32d9b8165f1b61ad278d9497f8d57ad618d9affcbdeaa494c210b4101e0c1905",
+    "src/main/java/dev/javalearning/notes/practice/TypedFields.java": "bbd8065b4a4ec24812a1f65eb2c5725ba3ee43ba79e1ab9dd31b6abefe6e07a2",
+    "src/test/java/dev/javalearning/notes/AppTest.java": "810b5c736f5964d1fca33bc75bafaddfd8a3f9a31f91905ebcf27cafa93d3b38",
+    "src/test/java/dev/javalearning/notes/CollectionContractsTest.java": "298ca3412f7fafe0c139d4672b334c0c8f5b27058b45ec5f600e1bf15cf13f75",
+    "src/test/java/dev/javalearning/notes/DataFormatsTest.java": "4d3e79b2122cc6f3d87e5c95fe4e743a34b2ae478048dcf89c740411aff27c67",
+    "src/test/java/dev/javalearning/notes/DictionaryInputTest.java": "01a527f3ca5d4e2d40e2e8a767378f5e10f3a6d055f6aaa9517f25ad6a914cae",
+    "src/test/java/dev/javalearning/notes/FailureBoundaryTest.java": "03fd122360711fcdecfce7b6bbf48f3a38314f955662ec9a5cbad1d852024c5a",
+    "src/test/java/dev/javalearning/notes/FileNoteRepositoryTest.java": "a95e5ed387b33faae00880a1b30cfa828755e68eb340089e66fbae762650d933",
+    "src/test/java/dev/javalearning/notes/LoopNoteQueriesTest.java": "6969231305bfc783cae1de5a627a3744b2be72a52f2dcbf56dc6f0bf4fc983dc",
+    "src/test/java/dev/javalearning/notes/MenuTreeTest.java": "99728592be1e123bc0d895e3f4c57b5876a6a4a8cc4fa6b90b8dcbd15b35b287",
+    "src/test/java/dev/javalearning/notes/NoteQueriesTest.java": "ed6f0a3d276144c8ce891ecdba795a7a7f2a3bd8f7ea57f971d1f97cf0711907",
+    "src/test/java/dev/javalearning/notes/NoteTest.java": "6f6a8faf6d29c2c7c50192f17f60254413b85fb0e4f753ade6c6085743acb18d",
+    "src/test/java/dev/javalearning/notes/PackagedCliIT.java": "c0349058cf6af6df6dd2cfbfd2710c618162f85f1934d8f7134c90d730818135",
+    "src/test/java/dev/javalearning/notes/ReportTotalsTest.java": "63053c49cd01dc35685f7ae6d5dfbec3fe4529487b8af25abcaf8711f7a454d9",
+    "src/test/java/dev/javalearning/notes/RepositoryTest.java": "a91576d88563451b08c1a3ccf336d5f77e325fcba383218499a170121103a0b2",
+    "src/test/java/dev/javalearning/notes/TypedFieldsTest.java": "45f0701cf590dd953a2b6ab6b65e011649045e64fb841fc26ed034bd542c97e6",
+    "tools/prepare_chapter.py": "e06fc8853732b354a439df09889afc42e49ce3bff25fb8c291ed1db7c445a736"
+  }
+}
